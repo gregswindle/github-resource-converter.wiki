@@ -58,7 +58,7 @@
 
 ## 3. InnerSource resources
 
-> <img align="left" alt="book" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/book.svg"> Learning materials and resources to support your software product and grow yourcommunity, from handbooks to how-to guides.
+> <img align="left" alt="book" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/book.svg"> Learning materials and resources to support your software product and grow your community, from handbooks to how-to guides.
 
 Visit Mozilla Science Lab's "['Working Open' Project Guide" ![External link][icon-octicon-link-external]][mozilla-working-open-url] page for structured exercises to help you create build docs and tools that support:
 
@@ -106,7 +106,7 @@ data while in-use (endpoint actions), in-motion (network traffic), and at-rest
 
 * "[Removing sensitive data from a repository](https://help.github.com/articles/removing-sensitive-data-from-a-repository/)".
 
-  > <img align="left" alt="quote" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/quote.svg">
+  > <img align="left" alt="quote" height="30" width="30" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/quote.svg"> 
   > If you commit sensitive data, such as a password or SSH key into a Git repository, you can
   > remove it from the history. To entirely remove unwanted files from a repository's history
   > you can use either the `git filter-branch` command or the [BFG Repo-Cleaner](http://rtyley.github.io/bfg-repo-cleaner/).
