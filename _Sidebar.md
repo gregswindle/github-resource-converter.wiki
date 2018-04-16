@@ -1,5 +1,11 @@
 <h2><a href="Home" title="gregswindle/github-resource-converter Wiki Home page"><img alt="Home" src="https://cdnjs.cloudflare.com/ajax/libs/octicons/4.4.0/svg/home.svg" height="30" width="30" align="bottom"> Wiki Home</a></h2>
 
+### Analytics
+
+> ![graph][icon-octicon-graph] Measure performance and success, as well as predictive analysis.
+
+* [Forensic analytics](Forensic-analytics)
+
 ### Git
 
 > ![terminal][icon-octicon-terminal] CLI snippets for `git`.
